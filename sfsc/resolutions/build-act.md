@@ -1,0 +1,44 @@
+# Resolution: Transfer tax exemption for new housing only
+
+**Introduced by:** Mari G
+
+**Date:** 2026-11-30
+
+**Status:** Draft
+
+---
+
+**WHEREAS**, San Francisco is currently facing an extreme housing affordability crisis, with median rent for new leases increasing over 20% from November 2025 to November 2026;
+
+**WHEREAS**, insufficient supply of new housing contributes significantly to this crisis, with a shortfall of over 20,000 units produced so far in the current Regional Housing Needs Allocation cycle;
+
+**WHEREAS**, San Francisco's current real estate transfer tax rates contribute to the high cost of housing development in the city;
+
+**WHEREAS**, revenue from the top two transfer tax brackets has totaled approximately $120 million per year since Proposition I passed in 2020;
+
+**WHEREAS**, due to the lack of new construction, revenue from the transfer tax on new housing in particular is low compared to other types of real estate, estimated by the City Controller to be approximately $2 million per year;
+
+**WHEREAS**, San Francisco is at risk of a significant budget deficit in the future, having cut services, slowed municipal hiring, and drawn down reserves ($600 million total) to balance the current budget;
+
+**WHEREAS**, the currently proposed BUILD Act legislation includes both a targeted exemption for new housing and an untargeted, broad cut to the transfer tax ($10 million+ from 5.5% to 3.5% and $25 million+ from 6.0% to 4.0%); and
+
+**WHEREAS**, the currently proposed legislation thereby sacrifices approximately $80 million per year in revenue via its broad cut when its targeted housing exemption alone would provide the vast majority of the expected benefit for a much lower cost; therefore, be it
+
+**RESOLVED**, that San Francisco Solidarity Club opposes the BUILD Act as currently drafted;
+
+**FURTHER RESOLVED**, that the Club supports the BUILD Act's transfer tax exemption for newly constructed housing, but opposes its broad transfer tax rate cut; and
+
+**FURTHER RESOLVED**, that the Club will support any amendment to that legislation to remove its broad rate cut, and the legislation as so amended, via submission of written public comment to elected officials, mobilization of members to give comment at Board of Supervisors committee meetings, and coalition-building with other pro-housing organizations to amplify these actions.
+
+---
+
+<details>
+    
+<summary>Voting record (TBD)</summary>
+
+### Action & Voting Record *(Complete after the vote)*
+* **Moved by:** [Name]
+* **Seconded by:** [Name]
+* **Vote:** [Yes] – [No] – [Abstain]
+* **Attested by:** [Secretary/Chair Name], [Title]
+</details>
