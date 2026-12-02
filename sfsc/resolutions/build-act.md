@@ -12,17 +12,15 @@
 
 **WHEREAS**, insufficient supply of new housing contributes significantly to this crisis, with a shortfall of over 20,000 units produced so far in the current Regional Housing Needs Allocation cycle;
 
-**WHEREAS**, San Francisco's current real estate transfer tax rates contribute to the high cost of construction in the city;
+**WHEREAS**, San Francisco's current real estate transfer tax rates contribute to the high cost of development in the city;
 
-**WHEREAS**, revenue from the top two transfer tax brackets has totaled approximately $200 million per year since Proposition I passed in 2020;
-
-**WHEREAS**, due to the lack of new housing construction, revenue from the transfer tax on new housing in particular is low compared to other types of real estate, estimated by the City Controller to be approximately $300,000 per year, a tiny fraction of the total transfer tax revenue;
+**WHEREAS**, total revenue from the top two transfer tax brackets has averaged approximately $200 million per year since Proposition I passed in 2020, while due to the lack of new housing construction, revenue from new housing in particular has averaged approximately $300,000 per year, a small fraction of the total;
 
 **WHEREAS**, San Francisco is at risk of a significant budget deficit in the future, having cut services, slowed municipal hiring, and drawn down reserves ($600 million reduction in total) to balance the current budget;
 
-**WHEREAS**, the currently proposed BUILD Act legislation includes both a targeted transfer tax exemption for new housing, which can be expected to remove a significant barrier to housing construction at a low cost; and
+**WHEREAS**, the currently proposed BUILD Act legislation includes a targeted transfer tax exemption for new housing, which can be expected to remove a significant barrier to housing construction at that relatively low cost (that $300,000 per year, approximately); and
 
-**WHEREAS**, the legislation also includes an untargeted, broad cut to the transfer tax ($10 million+ from 5.5% to 3.5% and $25 million+ from 6.0% to 4.0%) sacrificing approximately $80 million per year in revenue for a much smaller impact on housing construction; therefore, be it
+**WHEREAS**, the legislation also includes an untargeted, broad cut to the transfer tax ($10 million+ from 5.5% to 3.5% and $25 million+ from 6.0% to 4.0%) sacrificing approximately $67.5 million per year in future revenue for a much smaller impact on housing construction; therefore, be it
 
 **RESOLVED**, that San Francisco Solidarity Club opposes the BUILD Act as currently drafted;
 
